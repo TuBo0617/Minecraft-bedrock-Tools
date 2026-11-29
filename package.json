@@ -1,0 +1,16 @@
+{
+  "name": "mcbe-convenient-toolkit",
+  "version": "0.1.0-alpha",
+  "private": true,
+  "description": "Minecraft Bedrock Edition convenience toolkit addon (scripts + resource pack).",
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "build": "bash build.sh"
+  },
+  "license": "MIT",
+  "author": "TuBo0617",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TuBo0617/mcbe-convenient-toolkit.git"
+  }
+}

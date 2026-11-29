@@ -1,0 +1,35 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "便捷工具箱 · Convenient Toolkit",
+    "description": "便捷工具箱 v0.1.0-alpha：家园传送、死亡点回溯、坐标 HUD、状态加成、时间天气、传送到玩家。手机与电脑通用。",
+    "uuid": "9c3f73b9-24d0-4040-a363-1e79e5964057",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 21, 90]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "ce221e14-4769-44cb-a07a-13f2acbf10c1",
+      "version": [0, 1, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "681576ed-b29a-450e-b886-2c7e340c8c39",
+      "version": [0, 1, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    { "module_name": "@minecraft/server", "version": "2.0.0" },
+    { "module_name": "@minecraft/server-ui", "version": "2.0.0" }
+  ],
+  "metadata": {
+    "authors": [
+      "TuBo0617"
+    ],
+    "license": "MIT",
+    "url": "https://github.com/TuBo0617/mcbe-convenient-toolkit"
+  }
+}

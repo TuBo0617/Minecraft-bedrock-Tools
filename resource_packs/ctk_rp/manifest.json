@@ -1,0 +1,24 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "便捷工具箱 · 资源包",
+    "description": "便捷工具箱的贴图与语言文件，需与行为包一起启用。",
+    "uuid": "77ad9074-e77c-4040-bd6f-341b07870bd6",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 21, 90]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "3909888f-b142-4959-af80-5a1fa1cf6688",
+      "version": [0, 1, 0]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "TuBo0617"
+    ],
+    "license": "MIT",
+    "url": "https://github.com/TuBo0617/mcbe-convenient-toolkit"
+  }
+}
