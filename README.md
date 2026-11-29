@@ -100,7 +100,7 @@ bash build.sh             # 生成 dist/ConvenientToolkit-v0.1.0-alpha.mcaddon
 - Alpha 阶段，功能与数值仍可能调整；跨版本升级前建议备份存档。
 - 传送为「原坐标落点」，若目标位置被方块占据，可能被卡住或掉落，请谨慎在岩浆、虚空附近设置家园。
 - 时间与天气对全部玩家生效；本模组定位为私人世界 / 好友服的便捷工具，不建议用于公共竞技服。
-- 尚未覆盖全部平台逐一实测，欢迎在 [Issues](https://github.com/TuBo0617/mcbe-convenient-toolkit/issues) 反馈。
+- 尚未覆盖全部平台逐一实测，欢迎在 [Issues](https://github.com/TuBo0617/Minecraft-bedrock-Tools/issues) 反馈。
 
 ## 许可证
 

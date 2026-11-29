@@ -11,7 +11,7 @@ export const CONFIG = Object.freeze({
   /** 当前版本号（Alpha 阶段） */
   version: "0.1.0-alpha",
   /** 项目仓库地址 */
-  repo: "https://github.com/TuBo0617/mcbe-convenient-toolkit",
+  repo: "https://github.com/TuBo0617/Minecraft-bedrock-Tools",
   /** 作者 */
   author: "TuBo0617",
   /** 家园数量上限 */
